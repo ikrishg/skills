@@ -20,7 +20,7 @@ Names and prices change. Choose a **tier**, then use the tool's current alias fo
 In long agent runs, most of the cost is context being saved and read again, not writing. In the run this skill came from it was about three quarters, and one tier had taken over 90% of the total. So:
 
 1. **One ticket, one fresh agent.** Hand over through commits and a short note. Waking an old agent brings back everything it ever read.
-2. **Size the ticket, not the agent.** A limit in the brief gets ignored: nearly a third of one run's agents went past theirs. Give about five small issues, or one hard one. If an agent still passes 150,000 tokens, make the next ticket smaller.
+2. **Size the ticket, not the agent.** A limit in the brief gets ignored: in one run, nearly a third of the agents passed 150,000 tokens anyway. Give about five small issues, or one hard one. If one still goes past that, make the next ticket smaller.
 3. **Mind the cache.** A saved context expires, often after about five minutes, and then is paid for again. Keep other work going during a long command, or finish the turn.
 4. **Read narrowly.** Search first, then read the part. Print the last lines of long output. Take few, small screenshots.
 5. **Batch small fixes.** An agent can read 45,000 tokens of tools and instructions before its first step, so a one-line fix costs nearly as much as ten. Give one agent several from the same repository.
