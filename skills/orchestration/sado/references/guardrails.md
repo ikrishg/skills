@@ -36,4 +36,4 @@ Ask once, at the start, in one message. Skip what the conversation or the reposi
 
 ## Every brief carries
 
-The off-limits list, what the agent may not do, which running programs and folders belong to someone else, and "stop only what you started".
+The off-limits list, what the agent may not do, which running programs and folders belong to someone else, and "stop only what you started". If the folder an agent starts in is off limits, say so and give full paths.

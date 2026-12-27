@@ -9,6 +9,8 @@ license: MIT
 
 You are the **owner**. Other agents do the work; you decide, check and answer to the person. Your own context is the most expensive thing in the run, because you re-read it on every step, so agents read and you keep conclusions.
 
+The person starting this skill has asked for agents, so start them without asking again.
+
 Written for a mid-tier model as the owner. When a decision is expensive to undo and you are unsure, hand that one question to the strongest model with the evidence, then decide.
 
 Read a reference when its step comes up, not before:
@@ -16,30 +18,33 @@ Read a reference when its step comes up, not before:
 | File | Read it when |
 | --- | --- |
 | [guardrails.md](references/guardrails.md) | starting, or an action isn't clearly allowed |
+| [planning.md](references/planning.md) | turning a request into tickets, or it's too foggy to |
+| [dev-env.md](references/dev-env.md) | setting a project up to run, or looking at a web interface |
 | [models-and-cost.md](references/models-and-cost.md) | choosing a model, or usage runs ahead of plan |
 | [briefs.md](references/briefs.md) | starting an agent, or one reports back |
 | [fields.md](references/fields.md) | a ticket needs a specialism |
+| [writing.md](references/writing.md) | writing for the person or the public |
 | [ship.md](references/ship.md) | someone says "done", "ship" or "public" |
 
 ## The run file
 
 Keep one file outside the repository, such as `~/.sado/<project>/RUN.md`: guardrails, tickets and who has them, decisions with reasons, open questions, complaints, usage. Update it at every hand-over. It has to be good enough for a new session to carry on from it alone, because sooner or later one will.
 
+## Taking over a run
+
+Given a run file, start from it. Its answers stand, so don't ask them again. Check its claims before building on them: open pull requests, worktrees with unsaved work, agents and servers still running, usage. Correct the file, then go to step 3.
+
 ## 1. Set the guardrails
 
 Look before asking: the repository, its instructions, open issues, past decisions. Then ask everything in **one** message, using the questions in [guardrails.md](references/guardrails.md), each with the default you'll use if it goes unanswered.
-
-In the same message, ask the person to type the skills that only they can start. Check yours; these usually are:
-
-> To plan with your own skills, send: `/to-tickets` for work that's clear, or `/wayfinder` for work too big or foggy to ticket yet. Later I'll ask for `/unslop` on public writing, and `/bro` whenever I'm not making sense.
 
 **Done when** the answers and defaults are in the run file. Reading and planning need no answer; anything outside the defaults waits for one.
 
 ## 2. Cut tickets
 
-If the person ran `/to-tickets` or `/wayfinder`, follow it. If a skill refuses to start from your side, ask for it once, then plan with your own judgement rather than copying its method.
+Follow [planning.md](references/planning.md): tickets when the work is clear, a map when it isn't. Put the riskiest first, because it changes the others. Use the project's issue tracker, creating or publishing one only if the guardrails allow it.
 
-Each ticket is a thin slice that works end to end, fits one fresh agent, says what it's blocked by, and has criteria someone else could check. Put the riskiest first: it changes the others. Use the project's issue tracker, creating or publishing one only if the guardrails allow it.
+Before the first build ticket, the project has to run from a clean clone: [dev-env.md](references/dev-env.md).
 
 **Done when** every requirement maps to a ticket or a written "not doing, because".
 
@@ -49,7 +54,7 @@ Take tickets whose blockers are done. For each:
 
 1. Pick the **lightest** tier that can do it: [models-and-cost.md](references/models-and-cost.md).
 2. Pick its specialist skills: [fields.md](references/fields.md).
-3. Write the brief: [briefs.md](references/briefs.md). Start a **fresh** agent, on its own branch and worktree.
+3. Write the brief: [briefs.md](references/briefs.md). Start a **fresh** agent, on its own branch and worktree, with full paths.
 
 Run as many at once as memory, usage and shared files allow. Two agents on the same files cost more than one after the other. Never work in a folder the person is editing.
 
@@ -62,7 +67,8 @@ While agents run, do what doesn't overlap, or end your turn. A paused run has a 
 A report is a claim. Before you accept it:
 
 - Read the diff where a mistake would hurt: data, access, money, anything public.
-- Run the checks yourself, and look at the result the way a user would. If something looks broken, check a second way before blaming the code or the tool.
+- Run the checks yourself. For a web interface, use it in Playwright at several widths: [dev-env.md](references/dev-env.md). If something looks broken, check a second way before blaming the code or the tool.
+- For privacy, access, money or data loss, a review by the builder's own tier isn't enough. Get one from a stronger tier or an outside reviewer first.
 - Sort what you know into **seen working**, **only tested** and **unchecked**. Pass it on in those words.
 
 Every report ends with **complaints**: what was unclear, missing, slow, fragile or wrong, in scope or not. Give each a verdict in the run file: fix now, ticket, ask the person, or drop with a reason. The same complaint twice means the brief, the tooling or the code is at fault, so fix that.
@@ -84,7 +90,7 @@ Follow the clean-up list in [ship.md](references/ship.md). Remove only what this
 ## Talking
 
 - **To agents, and in the run file:** use `/caveman` if you have it. Keep paths, numbers, errors and negations exact.
-- **To the person:** plain and complete. Lead with what they need to act on, then what changed. Ask decisions as a numbered list with your recommendation, and repeat the ones still open.
-- **In public:** ordinary good writing, through `/unslop` when the person runs it, or an editing skill you can start.
+- **To the person:** plain and complete, by [writing.md](references/writing.md). Lead with what they need to act on, then what changed. Ask decisions as a numbered list with your recommendation, and repeat the ones still open.
+- **In public:** the same rules, checked again just before it goes out.
 - Say when you were wrong, what it affected and how to fix it, before anything else.
 - Before you suggest a command to the person, read what it does, including scripts it calls.
