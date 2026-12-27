@@ -79,8 +79,8 @@ for line in sizes:
     data = git("cat-file", "blob", sha)
     # The GPS pointer in EXIF, in either byte order.
     if re.search(r"\.(jpe?g|heic|webp|png|tiff?)$", path, re.I):
-        exif = data.find(b"Exif\0\0")
-        head = data[exif:exif + 4096] if exif >= 0 else data[:65536] if path.lower().endswith((".heic", ".webp", ".tif", ".tiff")) else b""
+        at = max(data.find(b"Exif\0\0"), data.find(b"eXIf"))
+        head = data[at:at + 65536] if at >= 0 else data[:65536]
         if b"\x88\x25\x00\x04\x00\x00\x00\x01" in head or b"\x25\x88\x04\x00\x01\x00\x00\x00" in head:
             note("PHOTO LOCATION", path, "holds GPS data")
     elif b"\0" not in data[:8000]:
