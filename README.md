@@ -27,6 +27,8 @@ Skills are grouped into buckets under [`skills/`](./skills/). Each bucket's READ
 
 - **[Product](./skills/product/README.md)**: deciding what to build before any code gets written.
   - [`hackathon-idea-eval`](./skills/product/hackathon-idea-eval/SKILL.md): score and kill hackathon ideas against one event.
+- **[Orchestration](./skills/orchestration/README.md)**: running work that is bigger than one agent.
+  - [`sado`](./skills/orchestration/sado/SKILL.md): super agent do. One agent owns the project, hands tickets to others, checks them, and ships it.
 
 ## Contributing
 

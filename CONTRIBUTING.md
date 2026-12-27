@@ -13,7 +13,7 @@ skills/
         └── REFERENCE.md     # optional, linked from SKILL.md
 ```
 
-Pick an existing bucket (`product/` today) or add one with its own `README.md`.
+Pick an existing bucket (`product/` or `orchestration/`) or add one with its own `README.md`.
 
 ## Frontmatter
 

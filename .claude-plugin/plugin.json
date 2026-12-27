@@ -12,6 +12,7 @@
     "agent-skills"
   ],
   "skills": [
-    "./skills/product/hackathon-idea-eval"
+    "./skills/product/hackathon-idea-eval",
+    "./skills/orchestration/sado"
   ]
 }

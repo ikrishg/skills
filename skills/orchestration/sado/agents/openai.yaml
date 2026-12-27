@@ -1,0 +1,5 @@
+interface:
+  display_name: "SADO"
+  short_description: "One agent owns the project and runs the rest"
+policy:
+  allow_implicit_invocation: false
