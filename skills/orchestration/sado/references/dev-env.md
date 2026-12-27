@@ -36,6 +36,8 @@ App code can run on the computer or in a container, whichever the project alread
 
 Put clones and worktrees somewhere that lasts, such as `~/.sado/<project>/`. Temporary folders get cleared. Give agents full paths: an agent starts in *your* folder, which may not be the project's.
 
+Start the owner in a neutral folder. Some tools stop a background session's agents from editing the folder it started in. Before promising to build in a given folder, have an agent change one line there.
+
 ## Look at it with Playwright
 
 Anything with a web interface is opened and used before it's called done, by the builder and again by you.

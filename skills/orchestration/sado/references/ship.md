@@ -48,6 +48,7 @@ If something is already out: revoke a leaked key first, then fix the current ver
 After shipping, or when a run is stopped for good. List first, then remove only what this run made.
 
 - [ ] Agents, servers, watchers and schedules stopped
+- [ ] Before each delete: list what's running from that folder, read the list, then delete, as separate steps
 - [ ] Containers this run started taken down; their data only if it was test data
 - [ ] Worktrees and merged branches removed, after checking nothing in them is unmerged or uncommitted
 - [ ] Scratch files, test data, test accounts, downloaded models, build output and unused packages removed

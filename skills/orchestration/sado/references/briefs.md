@@ -8,14 +8,18 @@ An agent knows only its brief. Give it the goal and the reasons, then trust it w
 GOAL      what works when you're done, for whom, and why it matters
 START     repository, worktree, branch, what to read first
 DONE      the ticket's criteria, each checkable
-SKILLS    the specialist skills to use
+SKILLS    named skills to load first, or "none fits"
 KNOWN     decisions made, dead ends, the person's own words where they matter
-LIMITS    what not to touch, do, stop or publish; memory, disk, one build at a time
+LIMITS    what not to touch, do, stop or publish; delete nothing you didn't
+          make, settings included; memory, disk, one build at a time
 SAVE      commit after each stage; hand back near 150k tokens of context, and
           don't end your turn while your own background work is still running
-LOOK      web interface: your own headless Playwright, at these widths
+LOOK      web interface: your own headless Playwright, at these widths;
+          always, also for small fixes
 REPORT    the format below
 ```
+
+In a pull request, write "Part of #12" unless every criterion is met. "Closes" shuts the issue with the rest undone.
 
 Quote the person's feedback instead of summarising it: "clean it up" and "this is terrible" ask for different work.
 

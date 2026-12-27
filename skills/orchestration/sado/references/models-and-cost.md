@@ -8,6 +8,7 @@ Names and prices change. Choose a **tier**, then use the tool's current alias fo
 | **Middle** (sonnet) | owning the run, most building, tests, docs, reviews | what it has failed twice |
 | **Heavy** (opus) | architecture, saving and migrating data, security and privacy, new visual design, bugs others gave up on | routine work |
 
+- Anything above the heavy tier costs far more. Ask the person before using it.
 - Start low. Two failed tries at the same thing moves it up a tier, with what was tried.
 - The checker is at least as strong as the builder when a mistake would hurt.
 - A light agent scouting first makes a heavy agent cheaper, because reading is most of the bill.
@@ -19,17 +20,17 @@ Names and prices change. Choose a **tier**, then use the tool's current alias fo
 In long agent runs, most of the cost is context being saved and read again, not writing. In the run this skill came from it was about three quarters, and one tier had taken over 90% of the total. So:
 
 1. **One ticket, one fresh agent.** Hand over through commits and a short note. Waking an old agent brings back everything it ever read.
-2. **Hand back early.** Around 150,000 tokens of context, stop at a clean point.
+2. **Size the ticket, not the agent.** A limit in the brief gets ignored: nearly a third of one run's agents went past theirs. Give about five small issues, or one hard one. If an agent still passes 150,000 tokens, make the next ticket smaller.
 3. **Mind the cache.** A saved context expires, often after about five minutes, and then is paid for again. Keep other work going during a long command, or finish the turn.
 4. **Read narrowly.** Search first, then read the part. Print the last lines of long output. Take few, small screenshots.
-5. **Batch small fixes.** Every agent pays for loading its own tools and skills before it starts, so a one-line fix can cost as much as ten. Give one agent several from the same repository.
+5. **Batch small fixes.** An agent can read 45,000 tokens of tools and instructions before its first step, so a one-line fix costs nearly as much as ten. Give one agent several from the same repository.
 6. **Don't do it twice.** One review per change, a second only for data, access or money. Keep facts in the run file.
 7. **Terse between agents.** `/caveman` cuts what is written, which is the smaller share, so do 1 to 4 first.
 
 ## Pace
 
-Check usage at every hand-over with the tool's own command, and compare it with an even pace to the reset. `scripts/usage.py` shows where it went, by model and by kind.
+Check usage before every start with the tool's own command. Look at **both** the short window and the week, and compare each with an even pace to its reset. Filling every window can empty the week in two days. `scripts/usage.py` shows where it went, by model and by kind.
 
 - **Behind:** add an agent, if memory allows.
-- **Ahead:** drop to one agent and lighter tiers before you stop. Stopping is the person's call, unless the limit is close.
+- **Ahead:** drop to one agent and lighter tiers before you stop. Stopping is the person's call, unless the limit is close. Tell them the day the week would run out at this pace, while there is still a choice.
 - **Near a limit:** have agents commit and write their note, then pause. Set the restart for just after the reset, and tell the person the date and time.
