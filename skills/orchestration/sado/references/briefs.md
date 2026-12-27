@@ -11,7 +11,9 @@ DONE      the ticket's criteria, each checkable
 SKILLS    the specialist skills to use
 KNOWN     decisions made, dead ends, the person's own words where they matter
 LIMITS    what not to touch, do, stop or publish; memory, disk, one build at a time
-SAVE      commit after each stage; hand back near 150k tokens of context
+SAVE      commit after each stage; hand back near 150k tokens of context, and
+          don't end your turn while your own background work is still running
+LOOK      web interface: your own headless Playwright, at these widths
 REPORT    the format below
 ```
 
@@ -49,3 +51,5 @@ Tell the person about anything that went wrong on their computer or in public, e
 ## Review brief
 
 Give a reviewer the diff, the criteria and the risks, not the builder's opinion. Ask for findings with a way to reproduce each, worst first, and accept "nothing found". Check a finding before fixing it: reviewers are wrong too.
+
+Review bots can find something new in every fix. After the second round, fix only what risks data, access, money or a crash, list the rest as leftovers in the pull request, and stop.

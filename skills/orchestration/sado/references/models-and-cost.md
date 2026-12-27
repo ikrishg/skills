@@ -22,8 +22,9 @@ In long agent runs, most of the cost is context being saved and read again, not 
 2. **Hand back early.** Around 150,000 tokens of context, stop at a clean point.
 3. **Mind the cache.** A saved context expires, often after about five minutes, and then is paid for again. Keep other work going during a long command, or finish the turn.
 4. **Read narrowly.** Search first, then read the part. Print the last lines of long output. Take few, small screenshots.
-5. **Don't do it twice.** One review per change, a second only for data, access or money. Keep facts in the run file.
-6. **Terse between agents.** `/caveman` cuts what is written, which is the smaller share, so do 1 to 4 first.
+5. **Batch small fixes.** Every agent pays for loading its own tools and skills before it starts, so a one-line fix can cost as much as ten. Give one agent several from the same repository.
+6. **Don't do it twice.** One review per change, a second only for data, access or money. Keep facts in the run file.
+7. **Terse between agents.** `/caveman` cuts what is written, which is the smaller share, so do 1 to 4 first.
 
 ## Pace
 

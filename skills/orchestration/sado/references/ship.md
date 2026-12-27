@@ -5,7 +5,7 @@ Copy the lists into the run file. Each line needs evidence (a command's result, 
 ## It works
 
 - [ ] Every ticket's criteria met, or moved to a later version by the person
-- [ ] Lint, types, tests and a clean production build pass from a fresh clone
+- [ ] Lint, types, tests and a clean production build pass from a fresh clone, with services from `compose.yaml`
 - [ ] The main path tried by hand, as a new user, on the real target
 - [ ] Empty, full, slow, offline, denied and wrong input all behave
 - [ ] Nobody loses work: undo, backups, a way back from each migration
@@ -16,7 +16,7 @@ Copy the lists into the run file. Each line needs evidence (a command's result, 
 Run each with a fresh agent and its skills from [fields.md](fields.md). Agree what passes before it starts. All four count as much as working code.
 
 - [ ] **Performance.** Load, input and scrolling on a slow device; size; memory; no layout shift. Numbers, before and after.
-- [ ] **Design.** Every screen at phone, tablet and desktop width, light and dark if both exist, with real content. It looks made for this subject, and nothing is cut off, crowded or left as a placeholder.
+- [ ] **Design.** Every screen in Playwright at the widths in [dev-env.md](dev-env.md), light and dark if both exist, with real content. It looks made for this subject, and nothing is cut off, crowded or left as a placeholder.
 - [ ] **UX.** Someone new gets the main job done without help. Features can be found. Errors say what to do. Keyboard, screen reader and 200% zoom work.
 - [ ] **Marketing.** The first screen says what it is, for whom and why. Every claim is true today. Copy has no filler. Titles, descriptions, sharing pictures, sitemap and structured data are right (SEO). Key facts are plain text that an assistant can quote (AEO). There's one clear next step, and every link works.
 
@@ -48,6 +48,7 @@ If something is already out: revoke a leaked key first, then fix the current ver
 After shipping, or when a run is stopped for good. List first, then remove only what this run made.
 
 - [ ] Agents, servers, watchers and schedules stopped
+- [ ] Containers this run started taken down; their data only if it was test data
 - [ ] Worktrees and merged branches removed, after checking nothing in them is unmerged or uncommitted
 - [ ] Scratch files, test data, test accounts, downloaded models, build output and unused packages removed
 - [ ] Debug code, dead files, unused assets and stale docs removed from the repository
