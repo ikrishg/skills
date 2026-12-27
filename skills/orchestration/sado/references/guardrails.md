@@ -9,7 +9,7 @@ Ask once, at the start, in one message. Skip what the conversation or the reposi
 3. **Code.** May I push branches and open pull requests? May I merge them after review and tests, and where?
 4. **Public.** Is anything here public, or going to be? What must never appear there?
 5. **Live.** May I deploy, change production data or settings, publish packages, or send messages?
-6. **Money and usage.** May I spend anything? How much of your usage can I use, and by when?
+6. **Money and usage.** May I spend anything? How much of your usage can I use, by when, and may I run a window right up to its limit?
 7. **This computer.** May I install things, or delete files I didn't make?
 8. **Taste.** What do you like and dislike? What do you want to see before it goes further?
 9. **Away.** When you're gone, should I wait on a question, or take my recommendation if it can be undone?
