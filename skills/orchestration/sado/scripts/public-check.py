@@ -32,7 +32,7 @@ SECRET = re.compile(
     rb"|\bAKIA[0-9A-Z]{16}\b|\bAIza[\w-]{35}|\bxox[abprs]-[\w-]{10,}|\bnpm_[A-Za-z0-9]{36}\b|\bsk_live_\w{16,}"
     rb"|\b(?:postgres(?:ql)?|mysql|mongodb(?:\+srv)?|redis)://[^\s:/@\"']+:[^\s@\"'$<{]{4,}@"
 )
-HOME = re.compile(rb"(?:/Users/|/home/|[A-Z]:\\Users\\)(?!(?:you|user|username|me|name|runner|shared|node|app)\b)[A-Za-z0-9._-]+", re.I)
+HOME = re.compile(rb"(?<![\w.@~-])(?:/Users/|/home/|[A-Z]:\\Users\\)(?!(?:you|user|username|me|name|example|runner|ubuntu|Shared|node|app)\b)[A-Za-z0-9._-]+")
 MAIL = re.compile(rb"\b[\w.+-]+@(?:gmail|outlook|hotmail|icloud|yahoo|proton|protonmail)\.(?:com|me)\b", re.I)
 FILES = re.compile(r"(?:^|/)(?:\.env(?!\.(?:example|sample|template)$)[^/]*|id_(?:rsa|ed25519)|.*\.(?:pem|p12|pfx|key|mobileprovision)|\.DS_Store|RUN\.md|todo\.md|HANDOVER[^/]*|transcript[^/]*)$", re.I)
 NAMES = [(n, re.compile(re.escape(n.encode()), re.I)) for n in names]
